@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Fourth Shift → Calendar",
+    "version": "1.0.1",
+    "description": "Export your Fourth shifts to any calendar app as an ICS file. Works with Google Calendar, Apple Calendar, and Outlook.",
+    "permissions": ["downloads", "tabs"],
+    "host_permissions": ["https://api.fourth.com/*"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "icons": {
+      "16":  "icons/icon16.png",
+      "32":  "icons/icon32.png",
+      "48":  "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "action": {
+      "default_title": "Export Fourth Shifts",
+      "default_icon": {
+        "16":  "icons/icon16.png",
+        "32":  "icons/icon32.png",
+        "48":  "icons/icon48.png",
+        "128": "icons/icon128.png"
+      },
+      "default_popup": "popup.html"
+    }
+  }

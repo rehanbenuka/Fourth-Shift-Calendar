@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: #fff;
+        color: #121212;
+        width: 300px;
+        padding: 24px 20px 20px;
+      }
+
+      .masthead {
+        border-top: 3px solid #121212;
+        border-bottom: 1px solid #121212;
+        padding: 6px 0;
+        margin-bottom: 20px;
+      }
+
+      .field {
+        margin-bottom: 12px;
+      }
+
+      label {
+        display: block;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: #121212;
+        margin-bottom: 4px;
+      }
+
+      input[type="date"] {
+        width: 100%;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 0;
+        color: #121212;
+        padding: 8px 10px;
+        font-size: 13px;
+        font-family: Georgia, serif;
+        outline: none;
+        transition: border-color 0.15s;
+      }
+
+      input[type="date"]:focus {
+        border-color: #121212;
+      }
+
+      .rule {
+        height: 1px;
+        background: #e2e2e2;
+        margin: 16px 0;
+      }
+
+      .buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        border-radius: 0;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: opacity 0.15s;
+      }
+
+      button:hover { opacity: 0.8; }
+      button:active { opacity: 0.6; }
+      button:disabled { opacity: 0.35; cursor: not-allowed; }
+
+      #tab-warning {
+        display: none;
+        font-size: 11px;
+        color: #b00;
+        margin-bottom: 12px;
+        line-height: 1.4;
+      }
+
+      #export-ical {
+        background: #121212;
+        color: #fff;
+        border: none;
+      }
+
+      #export-json {
+        background: #fff;
+        color: #121212;
+        border: 1px solid #121212;
+      }
+
+    </style>
+  </head>
+  <body>
+
+    <div class="masthead"></div>
+
+    <p id="tab-warning">Please navigate to the Fourth website before exporting.</p>
+
+    <div class="field">
+      <label>From</label>
+      <input type="date" id="from" />
+    </div>
+
+    <div class="field">
+      <label>To</label>
+      <input type="date" id="to" />
+    </div>
+
+    <div class="rule"></div>
+
+    <div class="buttons">
+      <button id="export-ical">Download ICS</button>
+      <button id="export-json">Download JSON</button>
+    </div>
+
+
+<script src="popup.js"></script>
+  </body>
+</html>
